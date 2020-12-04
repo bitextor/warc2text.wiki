@@ -2,6 +2,7 @@
 ```
 module load gcc
 module load cmake
+module load zlib/1.2.11
 ```
 Download and compile boost:
 ```
