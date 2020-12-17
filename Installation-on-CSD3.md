@@ -38,6 +38,6 @@ Download and compile warc2text:
 git clone --recurse-submodules https://github.com/bitextor/warc2text.git
 cd warc2text
 mkdir build && cd build
-cmake -DUCHARDET_PATH=$HOME/.local -DBoost_DIR=$HOME/.local/lib/cmake/Boost-1.75.0 ..
+cmake -DUCHARDET_PATH=$HOME/.local -DLIBZIP_PATH=$HOME/.local/lib64/libzip.so -DBoost_DIR=$HOME/.local/lib/cmake/Boost-1.75.0 ..
 make
 ```
