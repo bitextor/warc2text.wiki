@@ -7,7 +7,7 @@ module load zlib/1.2.11
 Download and compile boost:
 ```
 wget https://dl.bintray.com/boostorg/release/1.75.0/source/boost_1_75_0.tar.gz
-tar -xzf boost_1_75_0.tar.gz
+tar -xf boost_1_75_0.tar.gz
 cd boost_1_75_0
 ./bootstrap.sh --prefix=$HOME/.local
 ./b2 install
