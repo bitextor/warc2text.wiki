@@ -1,6 +1,7 @@
-# Building on CSD3
+# Building on CSD3 and Cirrus EPSRC Tier 2 HPC services
 ```
-module load gcc
+module load gcc/8.2.0 # This is only for Cirrus, it will fail in CSD3
+module load gcc # This is only for CSD3, it will fail in Cirrus
 module load cmake
 module load zlib/1.2.11
 ```
@@ -37,7 +38,7 @@ Download and compile warc2text:
 ```
 git clone --recurse-submodules https://github.com/bitextor/warc2text.git
 cd warc2text
-mkdir build && cd build
+mkdir build ; cd build
 cmake -DUCHARDET_PATH=$HOME/.local -DLIBZIP_PATH=$HOME/.local/lib64/libzip.so -DBoost_DIR=$HOME/.local/lib/cmake/Boost-1.75.0 ..
 make
 ```
