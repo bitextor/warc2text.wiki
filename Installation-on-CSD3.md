@@ -15,6 +15,7 @@ cd boost_1_75_0
 Download and compile uchardet:
 ```
 wget https://www.freedesktop.org/software/uchardet/releases/uchardet-0.0.7.tar.xz
+tar -xzf uchardet-0.0.7.tar.xz
 cd uchardet-0.0.7
 mkdir build && cd build
 cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/.local -DCMAKE_BUILD_TYPE=Release
