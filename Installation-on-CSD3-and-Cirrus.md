@@ -33,7 +33,7 @@ cd
 wget https://libzip.org/download/libzip-1.7.3.tar.xz
 tar -xf libzip-1.7.3.tar.xz
 cd libzip-1.7.3
-mkdir build && cd build
+mkdir build ; cd build
 cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/.local -DCMAKE_BUILD_TYPE=Release
 make
 make install
